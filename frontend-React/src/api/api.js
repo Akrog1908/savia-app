@@ -1,3 +1,4 @@
+
 const API = (import.meta.env.VITE_API_URL || "/api").replace(/\/$/, "");
 
 export async function request(path, options = {}) {
@@ -17,7 +18,21 @@ export async function request(path, options = {}) {
         headers
     });
 
-    const data = await response.json().catch(() => ({}));
+    // Leer la respuesta como texto para evitar errores
+    // cuando el servidor devuelve un cuerpo vacío.
+    const text = await response.text();
+
+    let data = {};
+
+    if (text.trim()) {
+        try {
+            data = JSON.parse(text);
+        } catch {
+            throw new Error(
+                `El servidor devolvió una respuesta inválida (HTTP ${response.status})`
+            );
+        }
+    }
 
     if (!response.ok) {
         throw new Error(
