@@ -68,6 +68,14 @@ const authLimiter = rateLimit({
 app.use("/api/auth/login", authLimiter);
 app.use("/api/auth/register", authLimiter);
 
+// RUTA TEMPORAL DE DIAGNÓSTICO
+app.get("/api/health", (req, res) => {
+    res.json({
+        status: "OK",
+        message: "Backend de Savia funcionando"
+    });
+});
+
 // RUTAS
 app.use("/api/auth", authRoutes);
 app.use("/api/plants", plantRoutes);
