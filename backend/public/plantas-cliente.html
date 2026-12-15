@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Savia | Plantas del cliente</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="contenedor header-contenido">
+            <a href="/" class="logo"><span>🌿</span>Savia</a>
+            <nav>
+                <a href="/">Plantas</a>
+                <a href="/clientes.html" class="activo">Clientes</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero hero-pequeno">
+            <div class="contenedor hero-contenido">
+                <div class="hero-texto">
+                    <p class="etiqueta">RELACIÓN CLIENTE → PLANTAS</p>
+                    <h1 id="tituloCliente">Plantas del cliente</h1>
+                    <p id="descripcionCliente">Cargando información...</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="admin-seccion">
+            <div class="contenedor">
+                <div class="admin-cabecera">
+                    <div>
+                        <p class="etiqueta">GET / PUT / DELETE</p>
+                        <h2>Plantas asociadas</h2>
+                    </div>
+                    <a href="/clientes.html" class="boton-secundario boton-link">← Volver a clientes</a>
+                </div>
+
+                <div id="mensajeRelacion" class="mensaje-api" aria-live="polite"></div>
+
+                <section class="relacion-panel">
+                    <h3>Agregar una planta al cliente</h3>
+                    <div class="relacion-form">
+                        <select id="plantaDisponible">
+                            <option value="">Seleccioná una planta sin cliente</option>
+                        </select>
+                        <button id="btnAsignar" class="boton-principal">Asociar planta</button>
+                    </div>
+                </section>
+
+                <div id="plantasCliente" class="plantas-grid"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="contenedor"><p>© 2026 Savia - Guía de plantas</p></div>
+    </footer>
+
+    <script src="js/plantas-cliente.js"></script>
+</body>
+</html>

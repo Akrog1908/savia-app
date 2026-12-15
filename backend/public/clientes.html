@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Savia | Clientes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="contenedor header-contenido">
+            <a href="/" class="logo"><span>🌿</span>Savia</a>
+            <nav>
+                <a href="/">Plantas</a>
+                <a href="/clientes.html" class="activo">Clientes</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero hero-pequeno">
+            <div class="contenedor hero-contenido">
+                <div class="hero-texto">
+                    <p class="etiqueta">PARTE 3 · ABM + RELACIÓN</p>
+                    <h1>Clientes de Savia</h1>
+                    <p>Administrá clientes y relacioná sus plantas desde la misma interfaz.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="admin-seccion">
+            <div class="contenedor">
+                <div class="admin-cabecera">
+                    <div>
+                        <p class="etiqueta">GET / POST / PUT / DELETE</p>
+                        <h2>Administración de clientes</h2>
+                    </div>
+                    <button id="btnNuevoCliente" class="boton-principal">+ Nuevo cliente</button>
+                </div>
+
+                <div id="mensajeClientes" class="mensaje-api" aria-live="polite"></div>
+                <div id="clientes" class="clientes-grid"></div>
+            </div>
+        </section>
+    </main>
+
+    <div id="modalCliente" class="modal oculto" aria-hidden="true">
+        <div class="modal-contenido">
+            <button id="cerrarModal" class="modal-cerrar" aria-label="Cerrar">×</button>
+            <p id="tituloModalCliente" class="etiqueta">NUEVO CLIENTE</p>
+            <h2 id="subtituloModalCliente">Crear cliente</h2>
+
+            <form id="formCliente">
+                <input type="hidden" id="clienteId">
+
+                <label for="clienteNombre">Nombre</label>
+                <input id="clienteNombre" type="text" required maxlength="120">
+
+                <label for="clienteDescripcion">Descripción</label>
+                <textarea id="clienteDescripcion" rows="4" required maxlength="500"></textarea>
+
+                <label for="clienteImagen">Imagen</label>
+                <input id="clienteImagen" type="text" required placeholder="/images/clients/vivero.webp">
+
+                <div class="modal-acciones">
+                    <button type="button" id="cancelarModal" class="boton-secundario">Cancelar</button>
+                    <button type="submit" class="boton-principal">Guardar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="contenedor"><p>© 2026 Savia - Guía de plantas</p></div>
+    </footer>
+
+    <script src="clientes.js"></script>
+</body>
+</html>

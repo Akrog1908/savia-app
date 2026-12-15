@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Savia | Plantas</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header class="header">
+
+        <div class="contenedor header-contenido">
+
+            <a href="/" class="logo">
+                <span>🌿</span>
+                Savia
+            </a>
+
+            <nav>
+                <a href="/" class="activo">
+                    Inicio
+                </a>
+
+                <a href="/?category=interior">
+                    Interior
+                </a>
+
+                <a href="/?category=exterior">
+                    Exterior
+                </a>
+
+                <a href="/?category=succulent">
+                    Suculentas
+                </a>
+
+                <a href="/?category=flower">
+                    Flores
+                </a>
+
+                <a href="/?category=tree">
+                    Árboles
+                </a>
+
+                <a href="/clientes.html">
+                    Clientes
+                </a>
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <section class="hero">
+
+            <div class="contenedor hero-contenido">
+
+                <div class="hero-texto">
+
+                    <p class="etiqueta">
+                        GUÍA DE PLANTAS
+                    </p>
+
+                    <h1>
+                        Descubrí el mundo de las plantas
+                    </h1>
+
+                    <p>
+                        Explorá nuestra colección de plantas,
+                        conocé sus características y encontrá
+                        la información que necesitás para cuidarlas.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="busqueda">
+
+            <div class="contenedor">
+
+                <div class="busqueda-contenido">
+
+                    <input
+                        type="text"
+                        id="busqueda"
+                        placeholder="Buscar una planta..."
+                    >
+
+                    <button id="btnBuscar">
+                        Buscar
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="catalogo">
+
+            <div class="contenedor">
+
+                <div class="titulo-seccion">
+
+                    <p class="etiqueta">
+                        EXPLORAR
+                    </p>
+
+                    <h2 id="tituloPlantas">
+                        Todas las plantas
+                    </h2>
+
+                </div>
+
+                <div
+                    id="plantas"
+                    class="plantas-grid"
+                >
+                    <p>Cargando plantas...</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="footer">
+
+        <div class="contenedor">
+
+            <p>
+                © 2026 Savia - Guía de plantas
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
