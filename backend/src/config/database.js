@@ -23,6 +23,14 @@ export async function connectDB() {
             db = client.db(dbName);
 
             console.log("MongoDB conectado correctamente");
+            console.log("Base de datos seleccionada:", db.databaseName);
+
+            const collections = await db.listCollections().toArray();
+
+            console.log(
+                "Colecciones encontradas:",
+                collections.map(collection => collection.name)
+            );
         }
 
         return db;
