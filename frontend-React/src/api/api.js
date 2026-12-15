@@ -1,6 +1,8 @@
 
 const API = (import.meta.env.VITE_API_URL || "/api").replace(/\/$/, "");
 
+console.log("API BASE CONFIGURADA:", API);
+
 export async function request(path, options = {}) {
     const token = localStorage.getItem("savia_token");
     const isFormData = options.body instanceof FormData;
